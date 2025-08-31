@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+	"forceConsistentCasingInFileNames": true,
+	"module": "commonjs",
+	"skipLibCheck": true,
+	"strict": true,
+	"target": "ES2020",
+	"esModuleInterop": true
+  }
+} 

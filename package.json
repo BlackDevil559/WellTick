@@ -1,0 +1,1 @@
+{"dependencies":{"@types/node-cron":"^3.0.11","@types/node-notifier":"^8.0.5","motia":"^0.6.1-beta.124","node-notifier":"^10.0.1","pm2":"^5.4.3"},"description":"A Motia-powered personal wellness assistant","main":"index.js","name":"wellness-assistant","scripts":{"start":"npx motia dev"},"version":"1.0.0"}
